@@ -3,7 +3,7 @@
 **概要**
 > followしてる人のfollowを知れる<br>
 > 繋がりのない人と仲良くなりたい。<br>
-> 新しい出会いを求める。<br>
+> 新しい出会いが欲しい。<br>
 
 ### 要件
 **Mandatory**<br>
@@ -24,10 +24,18 @@
 2. follow一覧を取得
 3. Webページの入力欄で記載されたアカウント名のエラーチェック
 > follow一覧にそのアカウントがあるか
-4. アカウント**A**にアクセスする
-5. follow一覧を取得。
-6. アカウント**B**にアクセスする
-7. アカウント**A**で検索した
+
+**ステップ3以降の具体的な実装手順**
+1. 自分がfollowしているアカウント名を格納するmy_listを作成。<br>
+2. 引数で渡された2つのアカウント名(文字列)のエラーチェックする。
+3. 2つのアカウント名から名付けられたリストを作成。
+> 今回は2つのリスト名をa_listとb_listと名付ける。
+4. 2次元Listx_listを作成。
+5. a_list && b_list && not myList に含まれていないアカウント名をx_listの要素1に格納する。
+6. x_listの要素1がfollowしているアカウント名を x_listの要素2に格納する。
+7. x_listのインデックスサイズ分繰り返し処理を行い、x_listの要素2でnot a_list && not b_list && not myList を求める。
+8. リストy_listに作成し、求めたものをy_listに格納する。
+
 
 
 ![image](https://github.com/subarunrun0812/python_automation_contest_2days/assets/86033765/f0a11981-2fe4-4f8f-b2d2-b2de54ff5705)
